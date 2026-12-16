@@ -1,5 +1,5 @@
 <div align="center">
-<img width="500" height="525" alt="Image" src="https://github.com/user-attachments/assets/864d43f2-7a61-4f81-878c-81b48b648574" />
+<img alt="Image" src="https://github.com/user-attachments/assets/864d43f2-7a61-4f81-878c-81b48b648574" />
 </div>
 
 # _**Solvate Suite**_
