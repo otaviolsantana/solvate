@@ -1,5 +1,5 @@
 <div align="center">
-<img width="750" height="247" alt="Image" src="https://github.com/user-attachments/assets/8a72a7b3-2c9b-474d-b68e-462ea95e8fb7" />
+<img width="500" height="165" alt="Image" src="https://github.com/user-attachments/assets/8a72a7b3-2c9b-474d-b68e-462ea95e8fb7" />
 </div>
 
 # _**TkMol Suite :: Molecular Toolkit for Molecular Modeling**_
