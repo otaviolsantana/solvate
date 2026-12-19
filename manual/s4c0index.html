@@ -337,8 +337,8 @@ document.write(`
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#file-management">4.1. <strong>File Management</strong></a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#outin">4.1.1. <strong>OUTIN</strong></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#files">4.1.2. <strong>FILES</strong></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sview">4.1.1. <strong>SVIEW</strong></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#outin">4.1.2. <strong>OUTIN</strong></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solvs">4.1.3. <strong>SOLVS</strong></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mdpar">4.1.4. <strong>MDPAR</strong></a></li>
 </ul>
@@ -414,8 +414,69 @@ document.write(`
 <h1><span class="section-number">4. </span><strong>Additional Modules</strong><a class="headerlink" href="#additional-modules" title="Link to this heading">#</a></h1>
 <section id="file-management">
 <h2><span class="section-number">4.1. </span><strong>File Management</strong><a class="headerlink" href="#file-management" title="Link to this heading">#</a></h2>
+
+<section id="sview">
+<h3><span class="section-number">4.1.1. </span><strong>SVIEW</strong><a class="headerlink" href="#files" title="Link to this heading">#</a></h3>
+<ul>
+<li><p>Input/output file viewer, editor, and analyser</p>
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>
+sview ⟨file.ext⟩ [⟨file2.ext⟩ ...] [⟨-options⟩]
+
+------------------------------------------------------------
+FILE FORMATS
+------------------------------------------------------------
+    xyz       [xTB]               (read/write)
+    xtb       [xTB]               (read)
+    inp       [ORCA]              (read/write)
+    out       [ORCA]              (read)
+    gro       [GROMACS]           (read/write)
+    pdb       [GROMACS]           (read/write)
+    dcd       [DCD + topology]    (read)
+    zip       [Project]           (read)
+------------------------------------------------------------
+VISUALIZATION OPTIONS
+------------------------------------------------------------
+    -qmv      [Quick molecular viewer]
+    -dif      [Two files side by side]
+    -sid      [Open in side viewer]
+    -blw      [Open in bottom viewer]
+------------------------------------------------------------
+GRAPHICS OPTIONS
+------------------------------------------------------------
+    -aut      [Automatic graphics profile]
+    -gpu      [Default GPU rendering]
+    -gcl      [Clean GPU environment]
+    -gdr      [Directed GPU rendering]
+    -cpu      [CPU software rendering]
+    -llv      [LLVMpipe rendering]
+    -ana      [Analysis without 3D]
+    -saf      [Safe mode]
+    -man      [Saved manual profile]
+    -mpr F    [External graphics profile]         [Value: F]
+    -tgp F    [Test graphics profile]             [Value: F]
+    -rgr      [Reset graphics preferences]
+------------------------------------------------------------
+GENERAL OPTIONS
+------------------------------------------------------------
+    -dia      [Graphics diagnostics]
+    -dep      [Check system dependencies]
+    -nsp      [Disable splash screen]
+    -ver      [Program version]
+    -hlp      [Help menu]
+------------------------------------------------------------
+Notes: (1) ZIP files always open in viewer mode.
+       (2) Files with -qmv and without -dif form a sequence.
+</pre></div>
+</div>
+</li>
+</ul>
+</section>
+<ul class="simple">
+<li><p><em>SVIEW</em> user manual [<a class="reference external" href="https://otaviolsantana.github.io/solvate/manual/s4c0index.html#sview" target="_blank">Program Manual</a>]</p></li>
+</ul>
+
 <section id="outin">
-<h3><span class="section-number">4.1.1. </span><strong>OUTIN</strong><a class="headerlink" href="#outin" title="Link to this heading">#</a></h3>
+<h3><span class="section-number">4.1.2. </span><strong>OUTIN</strong><a class="headerlink" href="#outin" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p>Manipulation of input/output files</p></li>
 </ul>
@@ -479,25 +540,6 @@ document.write(`
   (*) I,J = Integers; N,P,D = Real. (○) xTB available. (●) ORCA available. (■) GROMACS available.
 </pre></div>
 </div>
-</section>
-<section id="files">
-<h3><span class="section-number">4.1.2. </span><strong>FILES</strong><a class="headerlink" href="#files" title="Link to this heading">#</a></h3>
-<ul>
-<li><p>Input/output file Management</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>---------------------------------------------------------
-files ⟨solute+solvent_molN.ext⟩ [⟨-options⟩]
-
-PARAMETERS
-      input.ext [Output LOG/OUT/XTB file]
-
-OPTIONS
--cpt       [Compact the intermediate files] [Default: No] [-cp]
--ext       [Extract the intermediate files] [Default: No] [-ex]
----------------------------------------------------------
-</pre></div>
-</div>
-</li>
-</ul>
 </section>
 <section id="solvs">
 <h3><span class="section-number">4.1.3. </span><strong>SOLVS</strong><a class="headerlink" href="#solvs" title="Link to this heading">#</a></h3>
@@ -1371,8 +1413,8 @@ WARNING
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#file-management">4.1. <strong>File Management</strong></a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#outin">4.1.1. <strong>OUTIN</strong></a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#files">4.1.2. <strong>FILES</strong></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sview">4.1.1. <strong>SVIEW</strong></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#outin">4.1.2. <strong>OUTIN</strong></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#solvs">4.1.3. <strong>SOLVS</strong></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mdpar">4.1.4. <strong>MDPAR</strong></a></li>
 </ul>
